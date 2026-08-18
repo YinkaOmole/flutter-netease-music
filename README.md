@@ -1,3 +1,5 @@
+
+
 # Quiet
 
 [![CI](https://github.com/boyan01/flutter-netease-music/workflows/CI/badge.svg)](https://github.com/boyan01/flutter-netease-music/actions)
@@ -39,6 +41,7 @@ flutter pub global run intl_utils:generate
 debian:
 
    ```shell
+   sudo apt-get install -y ninja-build libgtk-3-dev
    sudo apt install libavcodec-dev libavformat-dev libavdevice-dev
    sudo apt-get install libsdl2-dev
    ```
@@ -68,4 +71,3 @@ debian:
 | ![playlist_detail](https://boyan01.github.io/quiet/playlist_detail.png) |                                                                             |    ![playing](https://boyan01.github.io/quiet/playing.png)    |        ![search](https://boyan01.github.io/quiet/search.jpg)        |
 | ![music_selection](https://boyan01.github.io/quiet/music_selection.png) | ![playlist_selector](https://boyan01.github.io/quiet/playlist_selector.jpg) |                                                               |     ![每日推荐](https://boyan01.github.io/quiet/daily_playlist.png)     |
 |     ![ios](https://boyan01.github.io/quiet/ios_playlist_detail.jpg)     |           ![ios](https://boyan01.github.io/quiet/user_detail.png)           |                                                               |                                                                     |
-
